@@ -1,0 +1,1410 @@
+[
+  {
+    "dataset": "skin",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "skin",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "spambase",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "spambase",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "letter",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "letter",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "avila",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "avila",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "htru2",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "htru2",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "banknote",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "banknote",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "compas",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "compas",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "diabetic",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "diabetic",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "fico",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "fico",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "give",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "give",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "transactions",
+    "depth": 2,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "transactions",
+    "depth": 2,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "skin",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "skin",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "spambase",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "spambase",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "letter",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "letter",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "avila",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "avila",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "htru2",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "htru2",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "banknote",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "banknote",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "compas",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "compas",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "diabetic",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "diabetic",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "fico",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "fico",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "give",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "give",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "transactions",
+    "depth": 3,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "transactions",
+    "depth": 3,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 256
+    }
+  },
+  {
+    "dataset": "skin",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "skin",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "spambase",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "spambase",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "letter",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "letter",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "avila",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "avila",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "htru2",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "htru2",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "banknote",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "banknote",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "compas",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "compas",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "diabetic",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "diabetic",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "fico",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "fico",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "give",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "give",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "transactions",
+    "depth": 4,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "transactions",
+    "depth": 4,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "skin",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "skin",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "spambase",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "spambase",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "letter",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "letter",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "avila",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "avila",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "htru2",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "htru2",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "banknote",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "banknote",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "cpp",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 16
+    }
+  },
+  {
+    "dataset": "compas",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "compas",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "diabetic",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "diabetic",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "fico",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "fico",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "give",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "give",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "transactions",
+    "depth": 5,
+    "penalty": 0.0,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  },
+  {
+    "dataset": "transactions",
+    "depth": 5,
+    "penalty": 0.01,
+    "backend": "gpu",
+    "options": {
+      "early": true,
+      "min_leaf": 0,
+      "threads": 8,
+      "memory_bytes": 51539607552,
+      "cap": 2000000,
+      "presolve": 1,
+      "lp_method": 0,
+      "batch": 64
+    }
+  }
+]

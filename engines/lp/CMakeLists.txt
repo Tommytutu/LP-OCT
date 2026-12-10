@@ -1,0 +1,5 @@
+pb_library(lp revision_experiments revision_experiments.cpp d3_optimized.cpp)
+pb_gurobi(lp_revision_experiments)
+pb_library(lp d3_kappa d3_kappa.cpp)
+pb_library(lp deep_structural_core deep_structural_core.cpp d3_optimized.cpp)
+pb_gurobi(lp_deep_structural_core)

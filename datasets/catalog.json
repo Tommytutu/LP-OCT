@@ -1,0 +1,107 @@
+[
+  {
+    "name": "avila",
+    "file": "avila.npz",
+    "observations": 20867,
+    "features": 85,
+    "classes": 12,
+    "source_url": "https://archive.ics.uci.edu/dataset/459/avila",
+    "sha256": "53f7af00031e8fae36d44748e3bee301a841f3dcc45c0e2ea1220bb56d50aa40",
+    "array_sha256": "9a7e70aa8a36e52d4a236fc085e91df1ab20aa57852ef0b4b7b8284111815218"
+  },
+  {
+    "name": "banknote",
+    "file": "banknote.npz",
+    "observations": 1372,
+    "features": 36,
+    "classes": 2,
+    "source_url": "https://archive.ics.uci.edu/dataset/267/banknote+authentication",
+    "sha256": "348e422d97ec47cd15d15c2b4f5a1c262c09056f4ba1a4477f9c265d1b5b0d48",
+    "array_sha256": "361196a9d8469589ebeb02b1caaa59fd0b370ec626d1f56b5ed5fea1563876e0"
+  },
+  {
+    "name": "compas",
+    "file": "compas.npz",
+    "observations": 12381,
+    "features": 71,
+    "classes": 2,
+    "sha256": "2d5d59deb42fef6a818dce38860823d5632f29cdf02e41f5d2361a87e73be6d4",
+    "array_sha256": "93bbd7bab56ae1a43999bd92df1511ac0d7181438e915a464b5bf2d53de2dfbd"
+  },
+  {
+    "name": "diabetic",
+    "file": "diabetic.npz",
+    "observations": 101766,
+    "features": 315,
+    "classes": 3,
+    "sha256": "1bde1047b25bf8f950eb4aa67531cc273b4ff573ae5aab0bb4e90a4dbe19ae56",
+    "array_sha256": "1642be9b7cf9cfc4ca359dc70aaf7ea0bac2dd36fd52a72053bf4ea25bfd0cd2"
+  },
+  {
+    "name": "fico",
+    "file": "fico.npz",
+    "observations": 10459,
+    "features": 159,
+    "classes": 2,
+    "sha256": "6c97fbe160404e9450b898e8c08881cc9ee8d51ce91be76c3237c5525cb7aa72",
+    "array_sha256": "a831837cb7ebb3a0869dcf0ea327a857a0b11ae646eaacf61496bb97cd433b4a"
+  },
+  {
+    "name": "give",
+    "file": "give.npz",
+    "observations": 150000,
+    "features": 57,
+    "classes": 2,
+    "sha256": "99de54747657634078fe180f7083ab5f3997edc8a695fc05121cb87356c93778",
+    "array_sha256": "2c8f129876b858305ad1ed19a0c45bddc0aba960bd8dbddde11ee89f39bc1737"
+  },
+  {
+    "name": "htru2",
+    "file": "htru2.npz",
+    "observations": 17898,
+    "features": 72,
+    "classes": 2,
+    "source_url": "https://archive.ics.uci.edu/dataset/372/htru2",
+    "sha256": "cebde3742c215bf502dfe1ab5f5cd87f8603fa28988e5d88001d9f2425b3d17f",
+    "array_sha256": "d0bd94e5793aeece27e80458bd5e9e62e50d7090df2c64737454b090b6a424d0"
+  },
+  {
+    "name": "letter",
+    "file": "letter.npz",
+    "observations": 20000,
+    "features": 99,
+    "classes": 26,
+    "source_url": "https://archive.ics.uci.edu/dataset/59/letter+recognition",
+    "sha256": "92bf9fcbcb598ae1ee959db3defafe52c047f9f62610ef52e8a87d015cecdeb7",
+    "array_sha256": "be6941e0f1cf5d6db8508fb4083796b765c41b3b228ee2b7e9a88d9c9e3e0215"
+  },
+  {
+    "name": "skin",
+    "file": "skin.npz",
+    "observations": 245057,
+    "features": 27,
+    "classes": 2,
+    "source_url": "https://archive.ics.uci.edu/dataset/229/skin+segmentation",
+    "sha256": "8a5ea22d1f5843cfbfa85010d8373f6b14a79ddcfbf93e8c8153060b20710f91",
+    "array_sha256": "9ffafbf0c831adbdce6e302ef470e63ab9f408bc46be3f44a2d8f78a55dd78a0"
+  },
+  {
+    "name": "spambase",
+    "file": "spambase.npz",
+    "observations": 4601,
+    "features": 152,
+    "classes": 2,
+    "source_url": "https://archive.ics.uci.edu/dataset/94/spambase",
+    "sha256": "763273611d8084e7466f4497cd4350da91296a38b0ba3268aa40193bf6dca730",
+    "array_sha256": "de3969a074560ce750a087e52c5f697e63681c7619606e59dff0018061dc89c3"
+  },
+  {
+    "name": "transactions",
+    "file": "transactions.npz",
+    "observations": 786363,
+    "features": 131,
+    "classes": 2,
+    "sha256": "c8e235de8f0a57e360b621a7824372dc34b1ffb141d56be5d3b20f9bfced4ba9",
+    "array_sha256": "3c089b10b065d348d9423d6f97cac02d8cb3ea1e688f06fa8c166f263706e0a7"
+  }
+]
